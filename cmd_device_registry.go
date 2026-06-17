@@ -40,6 +40,7 @@ var deviceCommands = []command{
 	commandByBool("devicename", runDeviceNameCommand),
 	commandByBool("apps", runAppsCommand),
 	commandByBool("date", runDateCommand),
+	commandByBool("settimezone", runSetTimezoneCommand),
 	commandByBool("diagnostics", runDiagnosticsCommand),
 	commandByBool("pair", runPairCommand),
 	commandByBool("readpair", runReadPairCommand),

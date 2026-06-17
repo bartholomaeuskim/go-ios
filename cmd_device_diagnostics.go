@@ -51,6 +51,12 @@ func runDateCommand(ctx commandContext) {
 	printDeviceDate(ctx.Device)
 }
 
+func runSetTimezoneCommand(ctx commandContext) {
+	timezone, _ := ctx.Args.String("--timezone")
+	err := ios.SetTimezone(ctx.Device, timezone)
+	exitIfError("failed setting timezone", err)
+}
+
 func runDiagnosticsCommand(ctx commandContext) {
 	printDiagnostics(ctx.Device)
 }

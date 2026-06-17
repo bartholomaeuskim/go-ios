@@ -86,6 +86,7 @@ Usage:
   ios crash ls [<pattern>] [options]
   ios crash rm <cwd> <pattern> [options]
   ios date [options]
+  ios settimezone [options] --timezone=<timezone>
   ios debug [options] [--stop-at-entry] <app_path>
   ios devicename [options]
   ios devicestate enable <profileTypeId> <profileId> [options]
@@ -255,6 +256,7 @@ The commands work as following:
 
     ios crash rm <cwd> <pattern> [options]        Remove file pattern from dir. Ex.: 'ios crash rm "." "*"' to delete everything
     ios date [options]                            Prints the device date
+    ios settimezone [options] --timezone=<timezone>  Pins the device timezone via lockdown without changing the clock. Ex.: settimezone --timezone=America/Chicago
     ios debug [--stop-at-entry] <app_path>        Start debug with lldb
     ios devicename [options]                      Prints the devicename
 
